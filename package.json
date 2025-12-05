@@ -1,0 +1,37 @@
+{
+  "name": "unlock-pdf",
+  "version": "0.0.1",
+  "description": "Remove passwords from PDF files",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "unlock-pdf": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && tsc-alias",
+    "prepublishOnly": "pnpm run build"
+  },
+  "keywords": [
+    "pdf",
+    "password",
+    "unlock",
+    "decrypt"
+  ],
+  "author": "Soham Datta",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "chalk": "4.1.2",
+    "commander": "^14.0.2",
+    "enquirer": "^2.4.1",
+    "inquirer": "^9.3.7"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^20.0.0",
+    "tsc-alias": "^1.8.16",
+    "typescript": "^5.0.0"
+  }
+}
